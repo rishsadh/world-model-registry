@@ -5,9 +5,16 @@
 <link href="https://rishsadh.com/world-model-registry"/>
 <link rel="self" href="https://rishsadh.com/world-model-registry/feed.xml"/>
 <id>https://rishsadh.com/world-model-registry</id>
-<updated>2026-10-20T00:00:00Z</updated>
+<updated>2026-12-01T00:00:00Z</updated>
 <author><name>Rish Sadh</name><uri>https://rishsadh.com</uri></author>
 <rights>Data CC BY 4.0</rights>
+<entry>
+<title>1 change on 2026-12-01</title>
+<link href="https://rishsadh.com/world-model-registry#changes"/>
+<id>https://rishsadh.com/world-model-registry#changes-2026-12-01</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<summary type="text">odyssey, terms, Ownership, API: quote and section (party name Company now Odyssey; section numbered 3.2): "As between the parties, Customer owns Customer Data. Customer hereby grants Company a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] developing, training, testing, and improving Company's machine-learning and artificial intelligence models and systems;" to "Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems; [...]". Source: https://odyssey.systems/legal (read 2026-12-01)</summary>
+</entry>
 <entry>
 <title>6 changes on 2026-10-20</title>
 <link href="https://rishsadh.com/world-model-registry#changes"/>

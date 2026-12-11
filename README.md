@@ -47,7 +47,7 @@ Every entry keeps a stable anchor. `#marble` on the page and in this file point 
 
 ## What changed
 
-The newest ten of 65. Every row carries the page it was read from and the date it was read. Full history in [CHANGELOG.md](CHANGELOG.md); an Atom feed is generated at `docs/feed.xml`.
+The newest ten of 66. Every row carries the page it was read from and the date it was read. Full history in [CHANGELOG.md](CHANGELOG.md); an Atom feed is generated at `docs/feed.xml`.
 
 | Date | Entry | Field | Was | Now | Source | Read on |
 |---|---|---|---|---|---|---|
@@ -60,7 +60,7 @@ The newest ten of 65. Every row carries the page it was read from and the date i
 | 2026-12-11 | runway-gwm-worlds | why_no_export | The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics variant is by a Get Access contact form. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format. | The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format. | [source](https://runway.com/product/robotics) | 2026-12-11 |
 | 2026-12-11 | worldlabs-atlas | access | Early access by request. The post carries a "Request early access to Atlas" action and no self-serve sign-up. | Released. World Labs' research index dates "Atlas: Releasing our next generation world model" 12 November 2026, and the product page carries "Try Atlas" and "Build with Atlas" actions. atlas.worldlabs.ai opens on a sign-in page. | [source](https://www.worldlabs.ai/blog) | 2026-12-11 |
 | 2026-12-11 | worldlabs-atlas | why_not_listed | No price, no export specification and no terms of its own are published, so there is nothing to record in the exportable or streamed columns. The post says "Atlas will power future versions of Marble and other products from World Labs." | The product page states no price and no export file format. It says "Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs." Atlas has not yet been read as an exportable or streamed entry. | [source](https://www.worldlabs.ai/atlas) | 2026-12-11 |
-| 2026-10-20 | marble | tiers[0].includes, Expand worlds to larger spaces | Expand worlds to larger spaces | Expand worlds to larger spaces (conflict: the pricing page lists this under Free, in the plan card and with a check in the Free column of its comparison table, read 2026-10-20; the billing docs list "Expanding worlds to larger spaces" under "Pro plan", "Unlocks advanced workflows, including:") | [source](https://docs.worldlabs.ai/marble/support/account-billing.md) | 2026-10-20 |
+| 2026-12-01 | odyssey | terms, Ownership, API: quote and section (party name Company now Odyssey; section numbered 3.2) | As between the parties, Customer owns Customer Data. Customer hereby grants Company a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] developing, training, testing, and improving Company's machine-learning and artificial intelligence models and systems; | Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems; [...] | [source](https://odyssey.systems/legal) | 2026-12-01 |
 
 ## Exportable
 
@@ -69,13 +69,13 @@ The tool hands you a file you can take away.
 | Tool | Vendor | You get | Price | Commercial use | Runs locally | Last verified |
 |---|---|---|---|---|---|---|
 | [Marble](#marble) | World Labs | Gaussian splat (SPZ, PLY), 360 panorama PNG, collider mesh GLB, high-quality mesh GLB (Pro), video render | $0, $20, $35, $95 per month; API $1.00 per 1,250 credits, one world 1,500 credits | Terms: any paid account owns output. Pricing page: commercial rights listed under Pro only. Conflict recorded. | No. Hosted web app and API. | 2026-10-20 |
-| [HunyuanWorld 1.0](#hunyuanworld-1-0) | Tencent Hunyuan | Layered triangle meshes as PLY (one file per layer), optional Draco DRC, plus the 360 panorama PNG | Free download, self-hosted. Hosted demo price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Lite fp8 build stated to run on consumer GPUs such as the RTX 4090; VRAM figure not published. | 2026-09-29 |
-| [HunyuanWorld-Voyager](#hunyuanworld-voyager) | Tencent Hunyuan | RGB-D video along a chosen camera path, convertible to a PLY point cloud | Free download, self-hosted | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Minimum 60 GB GPU memory for 540p; 80 GB recommended. | 2026-09-29 |
-| [HunyuanWorld-Mirror (HunyuanWorld 1.1)](#hunyuanworld-mirror) | Tencent Hunyuan | 3D Gaussians as gaussians.ply, point clouds, depth, normals, camera parameters, COLMAP export | Free download, self-hosted. Hugging Face Space demo. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. VRAM figure not published. | 2026-09-29 |
-| [HY-World 2.0](#hy-world-2-0) | Tencent Hunyuan | Gaussian splat as PLY and SPZ, mesh via TSDF fusion, point clouds | Free download, self-hosted. Hosted product price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. World generation: four or more GPUs recommended, tested with eight H20. VRAM figure not published. | 2026-09-29 |
-| [Matrix-3D](#matrix-3d) | Skywork AI | Panoramic video MP4 and a Gaussian splat PLY of the scene | Free download, self-hosted | MIT for code and weights; the licence does not mention outputs. Text-to-panorama is a LoRA on FLUX.1-dev, whose Hugging Face licence name is non-commercial. | Yes. Minimum 16 GB VRAM for the whole pipeline; 12 GB with the 5B model in low-VRAM mode; PanoLRM needs about 80 GB. | 2026-09-29 |
-| [FlashWorld](#flashworld) | FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team) | Gaussian splat as SPZ and PLY, plus a video | Free download, self-hosted. Hugging Face Space demo. | Code is Apache-2.0 on GitHub; the weights' Hugging Face card is tagged CC BY-NC-SA 4.0. Conflict recorded. | Yes. 51 GB at full speed on an A800; 24 GB with offload flags; below 10 GB with --offload_vae at about 10 minutes per scene. | 2026-09-29 |
-| [WorldGen](#worldgen) | Ziyang Xie | Gaussian splat PLY, or a mesh PLY in mesh mode | Free download, self-hosted | Apache-2.0 for code and weights; the licence does not mention outputs. Requires accepting the FLUX.1-dev licence, whose Hugging Face licence name is non-commercial. | Yes. Low-VRAM mode uses about 10 GB; set low_vram if under 24 GB. | 2026-09-29 |
+| [HunyuanWorld 1.0](#hunyuanworld-1-0) | Tencent Hunyuan | Layered triangle meshes as PLY (one file per layer), optional Draco DRC, plus the 360 panorama PNG | Free download, self-hosted. Hosted demo price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Lite fp8 build stated to run on consumer GPUs such as the RTX 4090; VRAM figure not published. | 2026-12-01 |
+| [HunyuanWorld-Voyager](#hunyuanworld-voyager) | Tencent Hunyuan | RGB-D video along a chosen camera path, convertible to a PLY point cloud | Free download, self-hosted | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Minimum 60 GB GPU memory for 540p; 80 GB recommended. | 2026-12-01 |
+| [HunyuanWorld-Mirror (HunyuanWorld 1.1)](#hunyuanworld-mirror) | Tencent Hunyuan | 3D Gaussians as gaussians.ply, point clouds, depth, normals, camera parameters, COLMAP export | Free download, self-hosted. Hugging Face Space demo. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. VRAM figure not published. | 2026-12-01 |
+| [HY-World 2.0](#hy-world-2-0) | Tencent Hunyuan | Gaussian splat as PLY and SPZ, mesh via TSDF fusion, point clouds | Free download, self-hosted. Hosted product price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. World generation: four or more GPUs recommended, tested with eight H20. VRAM figure not published. | 2026-12-01 |
+| [Matrix-3D](#matrix-3d) | Skywork AI | Panoramic video MP4 and a Gaussian splat PLY of the scene | Free download, self-hosted | MIT for code and weights; the licence does not mention outputs. Text-to-panorama is a LoRA on FLUX.1-dev, whose Hugging Face licence name is non-commercial. | Yes. Minimum 16 GB VRAM for the whole pipeline; 12 GB with the 5B model in low-VRAM mode; PanoLRM needs about 80 GB. | 2026-12-01 |
+| [FlashWorld](#flashworld) | FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team) | Gaussian splat as SPZ and PLY, plus a video | Free download, self-hosted. Hugging Face Space demo. | Code is Apache-2.0 on GitHub; the weights' Hugging Face card is tagged CC BY-NC-SA 4.0. Conflict recorded. | Yes. 51 GB at full speed on an A800; 24 GB with offload flags; below 10 GB with --offload_vae at about 10 minutes per scene. | 2026-12-01 |
+| [WorldGen](#worldgen) | Ziyang Xie | Gaussian splat PLY, or a mesh PLY in mesh mode | Free download, self-hosted | Apache-2.0 for code and weights; the licence does not mention outputs. Requires accepting the FLUX.1-dev licence, whose Hugging Face licence name is non-commercial. | Yes. Low-VRAM mode uses about 10 GB; set low_vram if under 24 GB. | 2026-12-01 |
 | [WorldSplat](#worldsplat) | timscheuerai | Gaussian splat PLY with COLMAP camera poses and a self-contained viewer page | Free download, self-hosted | Apache 2.0 per the README. The pose step depends on MASt3R, which is CC BY-NC-SA 4.0. | Yes. 12 GB VRAM minimum, 24 GB recommended. | 2026-10-20 |
 
 ## Streamed only
@@ -84,7 +84,7 @@ The tool shows you a world and gives you no file.
 
 | Tool | Vendor | What it shows | Why nothing exports | Price | Last verified |
 |---|---|---|---|---|---|
-| [Odyssey-2 (Odyssey-2 Pro API, Odyssey-2 Max, Agora-1)](#odyssey) | Odyssey | Interactive video simulation from text or an image. API docs: streams 720P video at 22 FPS, a new frame every 50 milliseconds, minutes long. The consumer page at experience.odyssey.ml shows a prompt box and an 8:00 timer; the odyssey.systems home page is a corporate page with no prompt box. Agora-1 puts up to four players in one generated world. | The API License Agreement defines Output Data as a streamed audiovisual output. The 23-page API docs index has interactive streams, viewable streams, simulations and recordings; recordings return a video URL, an events log, a thumbnail and a preview. No 3D asset endpoint is documented. Per-stream limit 150 seconds, per-connection 60 minutes. | not published. Consumer page shows no price; the API agreement says fees are set per Order and can change; the docs index has no pricing page. | 2026-09-29 |
+| [Odyssey-2 (Odyssey-2 Pro API, Odyssey-2 Max, Agora-1)](#odyssey) | Odyssey | Interactive video simulation from text or an image. API docs: streams 720P video at 22 FPS, a new frame every 50 milliseconds, minutes long. The consumer page at experience.odyssey.ml shows a prompt box and an 8:00 timer; the odyssey.systems home page is a corporate page with no prompt box. Agora-1 puts up to four players in one generated world. | The API License Agreement defines Output Data as a streamed audiovisual output. The 23-page API docs index has interactive streams, viewable streams, simulations and recordings; recordings return a video URL, an events log, a thumbnail and a preview. No 3D asset endpoint is documented. Per-stream limit 150 seconds, per-connection 60 minutes. | not published. Consumer page shows no price; the API agreement says fees are set per Order and can change; the docs index has no pricing page. | 2026-12-01 |
 | [Oasis 3 Preview](#decart-oasis-3) | Decart | A real-time promptable world model aimed at driving simulation: set a scene with text, send throttle and steering actions, get generated camera frames back. Product page: resolution 512x768x3, 22 FPS, under 200ms latency, three synchronised camera views. A browser demo runs at oasis3-preview.decart.ai. | The API returns four RGB frames per stream per call as H x W x 3 uint8 arrays over gRPC. No scene file or 3D asset is produced; the SDK's frame_consumer lets you record frames yourself. | $0.02/sec for Oasis 3 Preview realtime (docs pricing page). No subscriptions and no minimum spend. New accounts receive free credits for evaluation. | 2026-10-20 |
 | [Project Genie (Genie 4)](#project-genie) | Google DeepMind and Google Labs | A real-time interactive world from a text prompt or an uploaded image. Model page, Genie 4: "Genie 4 is our most realistic and interactive world model yet." "The model currently supports around a minute of continuous interaction, rather than extended sessions." Help page: "How long you can explore depends on the model and experience." | Google's launch post: Once you're done, you can download videos of your worlds and your explorations. The help page offers "Revisit the Experience", "Replay the Experience" and "Download a video of your playthrough." No 3D file is offered. | Bundled with Google AI Ultra. Google's 19 May 2026 post: the top AI Ultra plan reduced from $250 to $200 per month, a new $100 per month AI Ultra plan for developers, and Project Genie is now rolling out to all eligible AI Ultra $200 subscribers who are 18 or older. Help page: you will not need to use your AI credits to generate worlds. Help page: "Google AI Pro subscribers can join a waitlist, and access will be granted gradually based on availability." Google's plans page renders prices client-side and showed placeholders to the fetcher. | 2026-12-11 |
 | [GWM Worlds (GWM-1)](#runway-gwm-worlds) | Runway | Research post, 11 December 2025: an autoregressive model built on Gen-4.5 that generates frame by frame, runs in real time, and is controlled with camera pose, robot commands or audio. GWM Worlds generates an immersive, infinite, explorable space as you move through it, with geometry, lighting, physics. Up to 2 minutes of video at 720p. Research post, 3 September 2026, GWM Worlds 2 (Research Preview): "Interactive worlds generated in real time: continuous 720p video at 24 fps and audio at 48,000 Hz, responding to your inputs as you explore." | The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format. | not published. Runway's pricing page (Creative plans: Free $0, Standard $15 or $12 annual, Pro $35 or $28 annual, Max $95 or $76 annual per month) does not mention GWM. | 2026-12-11 |
@@ -227,7 +227,7 @@ Vendor: [World Labs](https://www.worldlabs.ai/). Last verified 2026-10-20.
 
 <a id="hunyuanworld-1-0"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-09-29.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -283,7 +283,7 @@ Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last ve
 
 <a id="hunyuanworld-voyager"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-09-29.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -329,7 +329,7 @@ Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last ve
 
 <a id="hunyuanworld-mirror"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-09-29.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -375,7 +375,7 @@ Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last ve
 
 <a id="hy-world-2-0"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-09-29.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -432,7 +432,7 @@ Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last ve
 
 <a id="matrix-3d"></a>
 
-Vendor: [Skywork AI](https://matrix-3d.github.io/). Last verified 2026-09-29.
+Vendor: [Skywork AI](https://matrix-3d.github.io/). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -480,7 +480,7 @@ Vendor: [Skywork AI](https://matrix-3d.github.io/). Last verified 2026-09-29.
 
 <a id="flashworld"></a>
 
-Vendor: [FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team)](https://imlixinyang.github.io/FlashWorld-Project-Page). Last verified 2026-09-29.
+Vendor: [FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team)](https://imlixinyang.github.io/FlashWorld-Project-Page). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -528,7 +528,7 @@ Vendor: [FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team)
 
 <a id="worldgen"></a>
 
-Vendor: [Ziyang Xie](https://worldgen.github.io/). Last verified 2026-09-29.
+Vendor: [Ziyang Xie](https://worldgen.github.io/). Last verified 2026-12-01.
 
 **Inputs**
 
@@ -624,7 +624,7 @@ Vendor: [timscheuerai](https://github.com/timscheuerai/worldsplat). Last verifie
 
 <a id="odyssey"></a>
 
-Vendor: [Odyssey](https://odyssey.systems/). Last verified 2026-09-29.
+Vendor: [Odyssey](https://odyssey.systems/). Last verified 2026-12-01.
 
 **What it shows:** Interactive video simulation from text or an image. API docs: streams 720P video at 22 FPS, a new frame every 50 milliseconds, minutes long. The consumer page at experience.odyssey.ml shows a prompt box and an 8:00 timer; the odyssey.systems home page is a corporate page with no prompt box. Agora-1 puts up to four players in one generated world.
 
@@ -637,7 +637,7 @@ Vendor: [Odyssey](https://odyssey.systems/). Last verified 2026-09-29.
 - Ownership of output, consumer terms. Section Terms of Service (Last Updated 2025-11-17), Your Content, paragraph Output (section numbers are not rendered on the page): "As between Odyssey and you, and subject to applicable law, you retain all ownership rights in and to your Output." ([source](https://odyssey.systems/legal))
 - Commercial use prohibited, consumer terms. Section Terms of Service, General Prohibitions and Odyssey's Enforcement Rights: "Use the Services, or any portion thereof, for any commercial purpose or for the benefit of any third party or in any manner not permitted by these Terms;" ([source](https://odyssey.systems/legal))
 - Perpetual licence to Odyssey including training. Section Terms of Service, Permissions to Your User Content and Output: "you hereby grant to Odyssey a non-exclusive, transferable, worldwide, perpetual, irrevocable, royalty-free license, with the right to sublicense through one or multiple tiers (including to other users), to use, copy, modify, create derivative works based upon, distribute, publicly display, and publicly perform your User Content and Output in connection with providing, operating and improving the Services and Odyssey's other products and services. This license includes the right to use User Content to build, train and finetune AI Systems." ([source](https://odyssey.systems/legal))
-- Ownership, API. Section API License Agreement (Last Updated 2026-01-22), Customer Data Rights: "As between the parties, Customer owns Customer Data. Customer hereby grants Company a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] developing, training, testing, and improving Company's machine-learning and artificial intelligence models and systems;" ([source](https://odyssey.systems/legal))
+- Ownership, API. Section API License Agreement (Last Updated 2026-01-22), Section 3.2 Customer Data Rights: "As between the parties, Customer owns Customer Data. Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems;" ([source](https://odyssey.systems/legal))
 - Restrictions, API. Section API License Agreement, Use Restrictions: "use the API in any of Your Applications to replicate or attempt to replace the user experience of the Company Offering; [...] use the API or Output Data to train, develop, or improve any machine-learning or AI models without our prior written consent;" ([source](https://odyssey.systems/legal))
 
 **Notes:** The API launch post dated 23 January 2026 says Odyssey-2 Pro and the Odyssey API are available to any developer. Odyssey-2 Max (21 April 2026) is in private beta with partners. The consumer terms prohibit commercial use while stating you own the output; no benchmarking clause was found; a 21 September 2026 post releases "a playable research preview of Agora-2" for up to 20 humans and agents, and a 15 September 2026 post introduces Odyssey-3, "a foundation world model that can power robots, drive cars, train AIs, pilot drones, and even play video games".

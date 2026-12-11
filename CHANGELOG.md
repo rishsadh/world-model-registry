@@ -4,6 +4,10 @@ Generated from the `changes` array in `data/registry.json` by `scripts/build.mjs
 
 Every line carries the source the change was read from and the date it was read. A change with no source is not recorded.
 
+## 2026-12-01
+
+- **odyssey**, terms, Ownership, API: quote and section (party name Company now Odyssey; section numbered 3.2): "As between the parties, Customer owns Customer Data. Customer hereby grants Company a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] developing, training, testing, and improving Company's machine-learning and artificial intelligence models and systems;" to "Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems; [...]". Source: https://odyssey.systems/legal (read 2026-12-01)
+
 ## 2026-10-20
 
 - **marble**, tiers[0].includes, Expand worlds to larger spaces: "Expand worlds to larger spaces" to "Expand worlds to larger spaces (conflict: the pricing page lists this under Free, in the plan card and with a check in the Free column of its comparison table, read 2026-10-20; the billing docs list "Expanding worlds to larger spaces" under "Pro plan", "Unlocks advanced workflows, including:")". Source: https://docs.worldlabs.ai/marble/support/account-billing.md (read 2026-10-20)

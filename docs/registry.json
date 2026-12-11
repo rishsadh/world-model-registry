@@ -2,7 +2,7 @@
   "meta": {
     "title": "World Model Registry",
     "version": "2",
-    "last_verified": "2026-10-20",
+    "last_verified": "2026-12-01",
     "scope": "Tools that generate a navigable scene or world from text, images or video. Exportable: the tool hands you a file. Streamed only: the tool shows you a world and gives you no file. Object-level generators are listed by name and not covered.",
     "canonical_url": "https://rishsadh.com/world-model-registry",
     "json_url": "https://rishsadh.com/world-model-registry/registry.json",
@@ -515,6 +515,15 @@
       "now": "10.5281/zenodo.22653071",
       "source": "https://doi.org/10.5281/zenodo.22653071",
       "read_on": "2026-09-08"
+    },
+    {
+      "date": "2026-12-01",
+      "entry_id": "odyssey",
+      "field": "terms, Ownership, API: quote and section (party name Company now Odyssey; section numbered 3.2)",
+      "was": "As between the parties, Customer owns Customer Data. Customer hereby grants Company a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] developing, training, testing, and improving Company's machine-learning and artificial intelligence models and systems;",
+      "now": "Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems; [...]",
+      "source": "https://odyssey.systems/legal",
+      "read_on": "2026-12-01"
     }
   ],
   "exportable": [
@@ -978,7 +987,7 @@
         "licence": "Tencent HunyuanWorld-1.0 Community License Agreement (Hugging Face model card: license other, tencent-hunyuanworld-1.0-community, extra_gated_eu_disallowed: true)",
         "url": "https://huggingface.co/tencent/HunyuanWorld-1"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/LICENSE",
@@ -1096,7 +1105,7 @@
         "licence": "Tencent HunyuanWorld-Voyager Community License Agreement",
         "url": "https://huggingface.co/tencent/HunyuanWorld-Voyager"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager/blob/main/LICENSE",
@@ -1213,7 +1222,7 @@
         "licence": "Tencent HunyuanWorld-Mirror Community License Agreement",
         "url": "https://huggingface.co/tencent/HunyuanWorld-Mirror"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror",
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror/blob/main/License.txt",
@@ -1380,7 +1389,7 @@
         "licence": "Tencent HY-World 2.0 Community License Agreement (Hugging Face model card: license other, tencent-hy-world-2.0-community). WorldStereo-2 weights are hosted at huggingface.co/hanshanxue/WorldStereo",
         "url": "https://huggingface.co/tencent/HY-World-2.0"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HY-World-2.0",
         "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt",
@@ -1501,7 +1510,7 @@
         "licence": "MIT (Hugging Face model card license: mit; gated: auto)",
         "url": "https://huggingface.co/Skywork/Matrix-3D"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/SkyworkAI/Matrix-3D",
         "https://github.com/SkyworkAI/Matrix-3D/blob/main/LICENSE",
@@ -1616,7 +1625,7 @@
         "licence": "Hugging Face card tag cc-by-nc-sa-4.0; GitHub code Apache-2.0",
         "url": "https://huggingface.co/imlixinyang/FlashWorld"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/imlixinyang/FlashWorld",
         "https://github.com/imlixinyang/FlashWorld/blob/main/LICENSE",
@@ -1728,7 +1737,7 @@
         "licence": "Apache-2.0 (Hugging Face model card license: apache-2.0)",
         "url": "https://huggingface.co/LeoXie/WorldGen"
       },
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://github.com/ZiYang-xie/WorldGen",
         "https://github.com/ZiYang-xie/WorldGen/blob/main/LICENSE",
@@ -1890,8 +1899,8 @@
         },
         {
           "topic": "Ownership, API",
-          "section": "API License Agreement (Last Updated 2026-01-22), Customer Data Rights",
-          "quote": "As between the parties, Customer owns Customer Data. Customer hereby grants Company a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] developing, training, testing, and improving Company's machine-learning and artificial intelligence models and systems;",
+          "section": "API License Agreement (Last Updated 2026-01-22), Section 3.2 Customer Data Rights",
+          "quote": "As between the parties, Customer owns Customer Data. Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems;",
           "url": "https://odyssey.systems/legal"
         },
         {
@@ -1902,7 +1911,7 @@
         }
       ],
       "notes": "The API launch post dated 23 January 2026 says Odyssey-2 Pro and the Odyssey API are available to any developer. Odyssey-2 Max (21 April 2026) is in private beta with partners. The consumer terms prohibit commercial use while stating you own the output; no benchmarking clause was found; a 21 September 2026 post releases \"a playable research preview of Agora-2\" for up to 20 humans and agents, and a 15 September 2026 post introduces Odyssey-3, \"a foundation world model that can power robots, drive cars, train AIs, pilot drones, and even play video games\".",
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-01",
       "sources": [
         "https://odyssey.systems/",
         "https://odyssey.systems/legal",

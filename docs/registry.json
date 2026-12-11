@@ -2,12 +2,12 @@
   "meta": {
     "title": "World Model Registry",
     "version": "2",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-11",
     "scope": "Tools that generate a navigable scene or world from text, images or video. Exportable: the tool hands you a file. Streamed only: the tool shows you a world and gives you no file. Object-level generators are listed by name and not covered.",
     "canonical_url": "https://rishsadh.com/world-model-registry",
     "json_url": "https://rishsadh.com/world-model-registry/registry.json",
     "schema_url": "https://rishsadh.com/world-model-registry/schema.json",
-    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-10-20. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
+    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-11. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
     "interested_party": "This registry is maintained by Rish Sadh, founder of Reidify, a design studio in Mumbai. It takes no money from any vendor listed, publishes no scores or rankings, and records only what vendors publish, quoted with dates.",
     "doi": "10.5281/zenodo.22653071"
   },
@@ -524,6 +524,87 @@
       "now": "Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems; [...]",
       "source": "https://odyssey.systems/legal",
       "read_on": "2026-12-01"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "project-genie",
+      "field": "name",
+      "was": "Project Genie (Genie 3)",
+      "now": "Project Genie (Genie 4)",
+      "source": "https://deepmind.google/models/genie/",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "project-genie",
+      "field": "what_it_shows",
+      "was": "A real-time interactive world from a text prompt, an uploaded or generated image, or a Street View location. Model page: photorealistic worlds at 720p resolution, 20-24 frames per second. Help page: 30 seconds to create a world and 60 seconds to explore it.",
+      "now": "A real-time interactive world from a text prompt or an uploaded image. Model page, Genie 4: \"Genie 4 is our most realistic and interactive world model yet.\" \"The model currently supports around a minute of continuous interaction, rather than extended sessions.\" Help page: \"How long you can explore depends on the model and experience.\"",
+      "source": "https://deepmind.google/models/genie/",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "project-genie",
+      "field": "why_no_export",
+      "was": "Google's launch post: Once you're done, you can download videos of your worlds and your explorations. The help page offers Download a video of your experience, Revisit the world and Reuse your prompts. No 3D file is offered.",
+      "now": "Google's launch post: Once you're done, you can download videos of your worlds and your explorations. The help page offers \"Revisit the Experience\", \"Replay the Experience\" and \"Download a video of your playthrough.\" No 3D file is offered.",
+      "source": "https://support.google.com/labs?p=project_genie",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "project-genie",
+      "field": "price",
+      "was": "Bundled with Google AI Ultra. Google's 19 May 2026 post: the top AI Ultra plan reduced from $250 to $200 per month, a new $100 per month AI Ultra plan for developers, and Project Genie is now rolling out to all eligible AI Ultra $200 subscribers who are 18 or older. Help page: you will not need to use your AI credits to generate worlds. Google's plans page renders prices client-side and showed placeholders to the fetcher.",
+      "now": "Bundled with Google AI Ultra. Google's 19 May 2026 post: the top AI Ultra plan reduced from $250 to $200 per month, a new $100 per month AI Ultra plan for developers, and Project Genie is now rolling out to all eligible AI Ultra $200 subscribers who are 18 or older. Help page: you will not need to use your AI credits to generate worlds. Help page: \"Google AI Pro subscribers can join a waitlist, and access will be granted gradually based on availability.\" Google's plans page renders prices client-side and showed placeholders to the fetcher.",
+      "source": "https://support.google.com/labs?p=project_genie",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "project-genie",
+      "field": "notes",
+      "was": "Genie 3 was announced on 5 August 2025 as a research preview with early access for a small cohort of academics and creators; Project Genie opened to US AI Ultra subscribers on 29 January 2026 and to eligible AI Ultra $200 subscribers globally in May 2026. The DeepMind page still calls it an experimental research prototype. No Genie-specific commercial-use clause was found; the general Google terms apply.",
+      "now": "Genie 3 was announced on 5 August 2025 as a research preview with early access for a small cohort of academics and creators; Project Genie opened to US AI Ultra subscribers on 29 January 2026 and to eligible AI Ultra $200 subscribers globally in May 2026. Read 11 December 2026: the DeepMind model page is headed Genie 4 and says \"Genie 4 is now available in Project Genie, starting with eligible Google AI Ultra subscribers, and the Gemini API and Google AI Studio.\" Project Genie's page calls it \"an experimental research prototype\". No Genie-specific commercial-use clause was found; the general Google terms apply.",
+      "source": "https://deepmind.google/models/genie/",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "runway-gwm-worlds",
+      "field": "terms, Ownership and commercial use of outputs: section (terms date; quote unchanged)",
+      "was": "Terms of Use (Last updated September 15, 2026), 4.4",
+      "now": "Terms of Use (Last updated October 23, 2026), 4.4",
+      "source": "https://runway.com/terms-of-use",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "runway-gwm-worlds",
+      "field": "why_no_export",
+      "was": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics variant is by a Get Access contact form. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format.",
+      "now": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format.",
+      "source": "https://runway.com/product/robotics",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "worldlabs-atlas",
+      "field": "access",
+      "was": "Early access by request. The post carries a \"Request early access to Atlas\" action and no self-serve sign-up.",
+      "now": "Released. World Labs' research index dates \"Atlas: Releasing our next generation world model\" 12 November 2026, and the product page carries \"Try Atlas\" and \"Build with Atlas\" actions. atlas.worldlabs.ai opens on a sign-in page.",
+      "source": "https://www.worldlabs.ai/blog",
+      "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "entry_id": "worldlabs-atlas",
+      "field": "why_not_listed",
+      "was": "No price, no export specification and no terms of its own are published, so there is nothing to record in the exportable or streamed columns. The post says \"Atlas will power future versions of Marble and other products from World Labs.\"",
+      "now": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" Atlas has not yet been read as an exportable or streamed entry.",
+      "source": "https://www.worldlabs.ai/atlas",
+      "read_on": "2026-12-11"
     }
   ],
   "exportable": [
@@ -1997,13 +2078,13 @@
     },
     {
       "id": "project-genie",
-      "name": "Project Genie (Genie 3)",
+      "name": "Project Genie (Genie 4)",
       "vendor": "Google DeepMind and Google Labs",
       "vendor_url": "https://deepmind.google/models/genie/",
       "category": "streamed",
-      "what_it_shows": "A real-time interactive world from a text prompt, an uploaded or generated image, or a Street View location. Model page: photorealistic worlds at 720p resolution, 20-24 frames per second. Help page: 30 seconds to create a world and 60 seconds to explore it.",
-      "why_no_export": "Google's launch post: Once you're done, you can download videos of your worlds and your explorations. The help page offers Download a video of your experience, Revisit the world and Reuse your prompts. No 3D file is offered.",
-      "price": "Bundled with Google AI Ultra. Google's 19 May 2026 post: the top AI Ultra plan reduced from $250 to $200 per month, a new $100 per month AI Ultra plan for developers, and Project Genie is now rolling out to all eligible AI Ultra $200 subscribers who are 18 or older. Help page: you will not need to use your AI credits to generate worlds. Google's plans page renders prices client-side and showed placeholders to the fetcher.",
+      "what_it_shows": "A real-time interactive world from a text prompt or an uploaded image. Model page, Genie 4: \"Genie 4 is our most realistic and interactive world model yet.\" \"The model currently supports around a minute of continuous interaction, rather than extended sessions.\" Help page: \"How long you can explore depends on the model and experience.\"",
+      "why_no_export": "Google's launch post: Once you're done, you can download videos of your worlds and your explorations. The help page offers \"Revisit the Experience\", \"Replay the Experience\" and \"Download a video of your playthrough.\" No 3D file is offered.",
+      "price": "Bundled with Google AI Ultra. Google's 19 May 2026 post: the top AI Ultra plan reduced from $250 to $200 per month, a new $100 per month AI Ultra plan for developers, and Project Genie is now rolling out to all eligible AI Ultra $200 subscribers who are 18 or older. Help page: you will not need to use your AI credits to generate worlds. Help page: \"Google AI Pro subscribers can join a waitlist, and access will be granted gradually based on availability.\" Google's plans page renders prices client-side and showed placeholders to the fetcher.",
       "terms": [
         {
           "topic": "Ownership of content",
@@ -2018,8 +2099,8 @@
           "url": "https://policies.google.com/terms"
         }
       ],
-      "notes": "Genie 3 was announced on 5 August 2025 as a research preview with early access for a small cohort of academics and creators; Project Genie opened to US AI Ultra subscribers on 29 January 2026 and to eligible AI Ultra $200 subscribers globally in May 2026. The DeepMind page still calls it an experimental research prototype. No Genie-specific commercial-use clause was found; the general Google terms apply.",
-      "last_verified": "2026-09-29",
+      "notes": "Genie 3 was announced on 5 August 2025 as a research preview with early access for a small cohort of academics and creators; Project Genie opened to US AI Ultra subscribers on 29 January 2026 and to eligible AI Ultra $200 subscribers globally in May 2026. Read 11 December 2026: the DeepMind model page is headed Genie 4 and says \"Genie 4 is now available in Project Genie, starting with eligible Google AI Ultra subscribers, and the Gemini API and Google AI Studio.\" Project Genie's page calls it \"an experimental research prototype\". No Genie-specific commercial-use clause was found; the general Google terms apply.",
+      "last_verified": "2026-12-11",
       "sources": [
         "https://deepmind.google/models/genie/",
         "https://deepmind.google/models/genie/prompt-guide/",
@@ -2046,12 +2127,12 @@
       "vendor_url": "https://runway.com/",
       "category": "streamed",
       "what_it_shows": "Research post, 11 December 2025: an autoregressive model built on Gen-4.5 that generates frame by frame, runs in real time, and is controlled with camera pose, robot commands or audio. GWM Worlds generates an immersive, infinite, explorable space as you move through it, with geometry, lighting, physics. Up to 2 minutes of video at 720p. Research post, 3 September 2026, GWM Worlds 2 (Research Preview): \"Interactive worlds generated in real time: continuous 720p video at 24 fps and audio at 48,000 Hz, responding to your inputs as you explore.\"",
-      "why_no_export": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics variant is by a Get Access contact form. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format.",
+      "why_no_export": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format.",
       "price": "not published. Runway's pricing page (Creative plans: Free $0, Standard $15 or $12 annual, Pro $35 or $28 annual, Max $95 or $76 annual per month) does not mention GWM.",
       "terms": [
         {
           "topic": "Ownership and commercial use of outputs",
-          "section": "Terms of Use (Last updated September 15, 2026), 4.4",
+          "section": "Terms of Use (Last updated October 23, 2026), 4.4",
           "quote": "The Company does not claim ownership of any of your Inputs or Outputs. Subject to your compliance with the Agreement, the Company does not restrict your commercial use of your Outputs. You acknowledge that Inputs and Outputs may be used by the Company to train and improve its AI models, algorithms and related technology, products and services",
           "url": "https://runway.com/terms-of-use"
         },
@@ -2063,7 +2144,7 @@
         }
       ],
       "notes": "Runway's 31 August 2026 post introduces Solaris, an interface world model that renders user interfaces frame by frame, also by early access; it is not a scene generator and is not listed. The pricing page and terms are for Runway's creative products; whether they govern GWM Worlds access is not published.",
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-11",
       "sources": [
         "https://runway.com/research/introducing-runway-gwm-1",
         "https://runway.com/product/robotics",
@@ -2090,7 +2171,7 @@
       "why_no_export": "generate.py outputs video frames (57 plus 40 per iteration); no 3D scene representation is produced by the released code.",
       "price": "Free download, self-hosted. Repository root LICENSE is MIT (Copyright (c) 2025 SkyworkAI and contributors); Matrix-Game-3/LICENSE.txt and the Matrix-Game-3 README say Apache License 2.0; the Hugging Face card is tagged apache-2.0. Hardware: A and H series GPUs tested, 64 GB RAM, Linux.",
       "notes": "The two licence statements inside one repository are recorded as found. The 28B MoE model and a model trained on real-world data are described as to be released.",
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-11",
       "sources": [
         "https://github.com/SkyworkAI/Matrix-Game",
         "https://github.com/SkyworkAI/Matrix-Game/blob/main/Matrix-Game-3/README.md",
@@ -2116,7 +2197,7 @@
       "why_no_export": "The model predicts the next chunk of 16 video frames; the released inference code writes video. The README lists 3D reconstruction as an application, not as an output.",
       "price": "Free download, self-hosted under the Tencent HY-WorldPlay Community License Agreement (release date December 17, 2025; same territory exclusion of the EU, UK and South Korea, and the 1 million monthly active user clause, as HunyuanWorld 1.0). GPU memory for the distilled model at 125 frames: 28G with sp=8, 34G with sp=4, 72G with sp=1. Hosted demo price not published; the page showed only a loading spinner on 3 September 2026 and on 29 September 2026 redirected to a login page with no price shown.",
       "notes": "Tencent's own HY-World 2.0 README classes HY-World 1.5 with Genie 3 and Cosmos as video world models. A lighter WorldPlay-5B model based on WAN was released 6 January 2026 with compromised quality per the README.",
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-11",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
         "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/License.txt",
@@ -2170,7 +2251,7 @@
       "underlying_entry_id": "marble",
       "you_get": "Page: \"A real 3D scene as a Gaussian splat (about 2 million splats at full resolution)\". Exports are SPZ or PLY splat, a 360 degree equirectangular panorama and a GLB collider mesh; the page says \"All three exports are free.\"",
       "price": "Credits per scene, on the vendor plan: Marble 1.1 Plus 160 credits per scene, Marble 1.1 80 credits per scene. Plans: Creator $19 per month, or $16 per month billed annually, 540 credits per month; Professional $75 per month, or $60 per month billed annually, 2,400 credits per month.",
-      "last_verified": "2026-09-29",
+      "last_verified": "2026-12-11",
       "sources": [
         "https://www.beeble.ai/features/3d-scene-generator",
         "https://beeble.ai/pricing-cloud"
@@ -2237,12 +2318,14 @@
       "vendor_url": "https://www.worldlabs.ai/",
       "category": "announced",
       "announced_on": "2026-09-01",
-      "access": "Early access by request. The post carries a \"Request early access to Atlas\" action and no self-serve sign-up.",
-      "why_not_listed": "No price, no export specification and no terms of its own are published, so there is nothing to record in the exportable or streamed columns. The post says \"Atlas will power future versions of Marble and other products from World Labs.\"",
-      "last_verified": "2026-09-29",
+      "access": "Released. World Labs' research index dates \"Atlas: Releasing our next generation world model\" 12 November 2026, and the product page carries \"Try Atlas\" and \"Build with Atlas\" actions. atlas.worldlabs.ai opens on a sign-in page.",
+      "why_not_listed": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" Atlas has not yet been read as an exportable or streamed entry.",
+      "last_verified": "2026-12-11",
       "sources": [
         "https://www.worldlabs.ai/blog/atlas",
-        "https://www.worldlabs.ai/"
+        "https://www.worldlabs.ai/",
+        "https://www.worldlabs.ai/atlas",
+        "https://www.worldlabs.ai/blog"
       ]
     },
     {
@@ -2285,7 +2368,7 @@
       "vendor": "Microsoft",
       "vendor_url": "https://github.com/microsoft/TRELLIS.2",
       "category": "object_only",
-      "last_verified": "2026-09-29"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "trellis",
@@ -2293,7 +2376,7 @@
       "vendor": "Microsoft",
       "vendor_url": "https://github.com/microsoft/TRELLIS",
       "category": "object_only",
-      "last_verified": "2026-09-29"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "triposplat",

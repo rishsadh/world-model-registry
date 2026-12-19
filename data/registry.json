@@ -2,12 +2,12 @@
   "meta": {
     "title": "World Model Registry",
     "version": "2",
-    "last_verified": "2026-12-11",
+    "last_verified": "2026-12-19",
     "scope": "Tools that generate a navigable scene or world from text, images or video. Exportable: the tool hands you a file. Streamed only: the tool shows you a world and gives you no file. Object-level generators are listed by name and not covered.",
     "canonical_url": "https://rishsadh.com/world-model-registry",
     "json_url": "https://rishsadh.com/world-model-registry/registry.json",
     "schema_url": "https://rishsadh.com/world-model-registry/schema.json",
-    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-11. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
+    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-19. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
     "interested_party": "This registry is maintained by Rish Sadh, founder of Reidify, a design studio in Mumbai. It takes no money from any vendor listed, publishes no scores or rankings, and records only what vendors publish, quoted with dates.",
     "doi": "10.5281/zenodo.22653071"
   },
@@ -1068,7 +1068,7 @@
         "licence": "Tencent HunyuanWorld-1.0 Community License Agreement (Hugging Face model card: license other, tencent-hunyuanworld-1.0-community, extra_gated_eu_disallowed: true)",
         "url": "https://huggingface.co/tencent/HunyuanWorld-1"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0/blob/main/LICENSE",
@@ -1186,7 +1186,7 @@
         "licence": "Tencent HunyuanWorld-Voyager Community License Agreement",
         "url": "https://huggingface.co/tencent/HunyuanWorld-Voyager"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager/blob/main/LICENSE",
@@ -1303,7 +1303,7 @@
         "licence": "Tencent HunyuanWorld-Mirror Community License Agreement",
         "url": "https://huggingface.co/tencent/HunyuanWorld-Mirror"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror",
         "https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror/blob/main/License.txt",
@@ -1706,7 +1706,7 @@
         "licence": "Hugging Face card tag cc-by-nc-sa-4.0; GitHub code Apache-2.0",
         "url": "https://huggingface.co/imlixinyang/FlashWorld"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "sources": [
         "https://github.com/imlixinyang/FlashWorld",
         "https://github.com/imlixinyang/FlashWorld/blob/main/LICENSE",
@@ -2353,7 +2353,7 @@
       "announced_on": "2026-08-07",
       "access": "Paper and project page only. The repository README news line reads \"2026.08.07: Paper and project page are released!\" and the repository holds a README and images, with no code, weights or licence file at the time of reading.",
       "why_not_listed": "Nothing is released to use, so there is no file, price or licence to record. Project page: \"an agentic framework that turns one open-ended prompt into an explicit, explorable, and editable open-world 3D scene.\" README title: \"WorldClaw: Agentic 3D Open-world Generation at Scale\".",
-      "last_verified": "2026-10-20",
+      "last_verified": "2026-12-19",
       "sources": [
         "https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw",
         "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/",

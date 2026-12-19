@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22653071.svg)](https://doi.org/10.5281/zenodo.22653071)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
-[![Last verified](https://img.shields.io/badge/last%20verified-2026--12--11-brightgreen.svg)](CHANGELOG.md)
+[![Last verified](https://img.shields.io/badge/last%20verified-2026--12--19-brightgreen.svg)](CHANGELOG.md)
 
 What you actually get as a file, what it costs, and what you are allowed to do with it.
 
@@ -15,7 +15,7 @@ Generated from `data/registry.json` by `scripts/build.mjs`. Do not edit this fil
 
 For every world model or scene generator, this registry records what you actually get as a file, what it costs, and what you are allowed to do with it. Every figure, price and clause is quoted from the vendor's own live page, with the date it was read. Where a vendor publishes nothing, the entry says "not published" rather than guessing.
 
-Version 2. Last verified 2026-12-11. 9 exportable entries, 7 streamed-only entries, 4 hosted wrappers, 3 announced but not available, 5 object-level names out of scope.
+Version 2. Last verified 2026-12-19. 9 exportable entries, 7 streamed-only entries, 4 hosted wrappers, 3 announced but not available, 5 object-level names out of scope.
 
 Scope: Tools that generate a navigable scene or world from text, images or video. Exportable: the tool hands you a file. Streamed only: the tool shows you a world and gives you no file. Object-level generators are listed by name and not covered.
 
@@ -24,7 +24,7 @@ This registry is maintained by Rish Sadh, founder of Reidify, a design studio in
 ## Cite this
 
 ```
-Rish Sadh, "World Model Registry", version 2, 2026-12-11. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.
+Rish Sadh, "World Model Registry", version 2, 2026-12-19. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.
 ```
 
 `CITATION.cff` at the repository root carries the same string, so GitHub's "Cite this repository" button gives you this and nothing else. It is generated from `meta`, so it cannot drift from the page or the data.
@@ -39,7 +39,7 @@ The registry is a static JSON file. There is no API to sign up for and no key to
 | Schema | https://rishsadh.com/world-model-registry/schema.json |
 | Page | https://rishsadh.com/world-model-registry |
 | Licence | Data CC BY 4.0. Code MIT. |
-| Version | 2, last verified 2026-12-11 |
+| Version | 2, last verified 2026-12-19 |
 
 The shape, in three lines. `meta` carries the version, the dates and the citation string. `exportable` and `streamed` carry one object per tool, each with quoted `commercial_rights`, `restrictive_clauses`, `sources`, a `contact_route` and a `first_listed` date. `changes`, `hosted_wrappers`, `announced` and `object_only` carry the change log, the tools that resell someone else's model, the announced but unreleased, and the out-of-scope names.
 
@@ -69,12 +69,12 @@ The tool hands you a file you can take away.
 | Tool | Vendor | You get | Price | Commercial use | Runs locally | Last verified |
 |---|---|---|---|---|---|---|
 | [Marble](#marble) | World Labs | Gaussian splat (SPZ, PLY), 360 panorama PNG, collider mesh GLB, high-quality mesh GLB (Pro), video render | $0, $20, $35, $95 per month; API $1.00 per 1,250 credits, one world 1,500 credits | Terms: any paid account owns output. Pricing page: commercial rights listed under Pro only. Conflict recorded. | No. Hosted web app and API. | 2026-10-20 |
-| [HunyuanWorld 1.0](#hunyuanworld-1-0) | Tencent Hunyuan | Layered triangle meshes as PLY (one file per layer), optional Draco DRC, plus the 360 panorama PNG | Free download, self-hosted. Hosted demo price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Lite fp8 build stated to run on consumer GPUs such as the RTX 4090; VRAM figure not published. | 2026-12-01 |
-| [HunyuanWorld-Voyager](#hunyuanworld-voyager) | Tencent Hunyuan | RGB-D video along a chosen camera path, convertible to a PLY point cloud | Free download, self-hosted | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Minimum 60 GB GPU memory for 540p; 80 GB recommended. | 2026-12-01 |
-| [HunyuanWorld-Mirror (HunyuanWorld 1.1)](#hunyuanworld-mirror) | Tencent Hunyuan | 3D Gaussians as gaussians.ply, point clouds, depth, normals, camera parameters, COLMAP export | Free download, self-hosted. Hugging Face Space demo. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. VRAM figure not published. | 2026-12-01 |
+| [HunyuanWorld 1.0](#hunyuanworld-1-0) | Tencent Hunyuan | Layered triangle meshes as PLY (one file per layer), optional Draco DRC, plus the 360 panorama PNG | Free download, self-hosted. Hosted demo price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Lite fp8 build stated to run on consumer GPUs such as the RTX 4090; VRAM figure not published. | 2026-12-19 |
+| [HunyuanWorld-Voyager](#hunyuanworld-voyager) | Tencent Hunyuan | RGB-D video along a chosen camera path, convertible to a PLY point cloud | Free download, self-hosted | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. Minimum 60 GB GPU memory for 540p; 80 GB recommended. | 2026-12-19 |
+| [HunyuanWorld-Mirror (HunyuanWorld 1.1)](#hunyuanworld-mirror) | Tencent Hunyuan | 3D Gaussians as gaussians.ply, point clouds, depth, normals, camera parameters, COLMAP export | Free download, self-hosted. Hugging Face Space demo. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. VRAM figure not published. | 2026-12-19 |
 | [HY-World 2.0](#hy-world-2-0) | Tencent Hunyuan | Gaussian splat as PLY and SPZ, mesh via TSDF fusion, point clouds | Free download, self-hosted. Hosted product price not published. | Community licence: outputs are yours; not licensed in the EU, UK or South Korea; licence needed above 1M monthly active users | Yes. World generation: four or more GPUs recommended, tested with eight H20. VRAM figure not published. | 2026-12-01 |
 | [Matrix-3D](#matrix-3d) | Skywork AI | Panoramic video MP4 and a Gaussian splat PLY of the scene | Free download, self-hosted | MIT for code and weights; the licence does not mention outputs. Text-to-panorama is a LoRA on FLUX.1-dev, whose Hugging Face licence name is non-commercial. | Yes. Minimum 16 GB VRAM for the whole pipeline; 12 GB with the 5B model in low-VRAM mode; PanoLRM needs about 80 GB. | 2026-12-01 |
-| [FlashWorld](#flashworld) | FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team) | Gaussian splat as SPZ and PLY, plus a video | Free download, self-hosted. Hugging Face Space demo. | Code is Apache-2.0 on GitHub; the weights' Hugging Face card is tagged CC BY-NC-SA 4.0. Conflict recorded. | Yes. 51 GB at full speed on an A800; 24 GB with offload flags; below 10 GB with --offload_vae at about 10 minutes per scene. | 2026-12-01 |
+| [FlashWorld](#flashworld) | FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team) | Gaussian splat as SPZ and PLY, plus a video | Free download, self-hosted. Hugging Face Space demo. | Code is Apache-2.0 on GitHub; the weights' Hugging Face card is tagged CC BY-NC-SA 4.0. Conflict recorded. | Yes. 51 GB at full speed on an A800; 24 GB with offload flags; below 10 GB with --offload_vae at about 10 minutes per scene. | 2026-12-19 |
 | [WorldGen](#worldgen) | Ziyang Xie | Gaussian splat PLY, or a mesh PLY in mesh mode | Free download, self-hosted | Apache-2.0 for code and weights; the licence does not mention outputs. Requires accepting the FLUX.1-dev licence, whose Hugging Face licence name is non-commercial. | Yes. Low-VRAM mode uses about 10 GB; set low_vram if under 24 GB. | 2026-12-01 |
 | [WorldSplat](#worldsplat) | timscheuerai | Gaussian splat PLY with COLMAP camera poses and a self-contained viewer page | Free download, self-hosted | Apache 2.0 per the README. The pose step depends on MASt3R, which is CC BY-NC-SA 4.0. | Yes. 12 GB VRAM minimum, 24 GB recommended. | 2026-10-20 |
 
@@ -111,7 +111,7 @@ Announced by its vendor but not released, so there is no file, price or licence 
 |---|---|---|---|---|---|
 | [Atlas](#worldlabs-atlas) | World Labs | 2026-09-01 | Released. World Labs' research index dates "Atlas: Releasing our next generation world model" 12 November 2026, and the product page carries "Try Atlas" and "Build with Atlas" actions. atlas.worldlabs.ai opens on a sign-in page. | The product page states no price and no export file format. It says "Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs." Atlas has not yet been read as an exportable or streamed entry. | 2026-12-11 |
 | [WorldGen (Meta)](#meta-worldgen) | Meta | 2025-11-20 | Paper only. arXiv records "[Submitted on 20 Nov 2025]" and lists no code, weights, demo or product page. Meta's blog post dated 21 Nov 2025 says "While this work is still in the research phase and not available to developers". | Nothing is released to use, so there is no file, price or licence to record. Title: "WorldGen: From Text to Traversable and Interactive 3D Worlds". | 2026-10-20 |
-| [Hunyuan3D-WorldClaw](#hunyuan3d-worldclaw) | Tencent Hunyuan | 2026-08-07 | Paper and project page only. The repository README news line reads "2026.08.07: Paper and project page are released!" and the repository holds a README and images, with no code, weights or licence file at the time of reading. | Nothing is released to use, so there is no file, price or licence to record. Project page: "an agentic framework that turns one open-ended prompt into an explicit, explorable, and editable open-world 3D scene." README title: "WorldClaw: Agentic 3D Open-world Generation at Scale". | 2026-10-20 |
+| [Hunyuan3D-WorldClaw](#hunyuan3d-worldclaw) | Tencent Hunyuan | 2026-08-07 | Paper and project page only. The repository README news line reads "2026.08.07: Paper and project page are released!" and the repository holds a README and images, with no code, weights or licence file at the time of reading. | Nothing is released to use, so there is no file, price or licence to record. Project page: "an agentic framework that turns one open-ended prompt into an explicit, explorable, and editable open-world 3D scene." README title: "WorldClaw: Agentic 3D Open-world Generation at Scale". | 2026-12-19 |
 
 ## Object-level, out of scope
 
@@ -227,7 +227,7 @@ Vendor: [World Labs](https://www.worldlabs.ai/). Last verified 2026-10-20.
 
 <a id="hunyuanworld-1-0"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-19.
 
 **Inputs**
 
@@ -283,7 +283,7 @@ Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last ve
 
 <a id="hunyuanworld-voyager"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-19.
 
 **Inputs**
 
@@ -329,7 +329,7 @@ Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last ve
 
 <a id="hunyuanworld-mirror"></a>
 
-Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-01.
+Vendor: [Tencent Hunyuan](https://3d-models.hunyuan.tencent.com/world/). Last verified 2026-12-19.
 
 **Inputs**
 
@@ -480,7 +480,7 @@ Vendor: [Skywork AI](https://matrix-3d.github.io/). Last verified 2026-12-01.
 
 <a id="flashworld"></a>
 
-Vendor: [FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team)](https://imlixinyang.github.io/FlashWorld-Project-Page). Last verified 2026-12-01.
+Vendor: [FlashWorld authors (Xinyang Li and others, with the Hunyuan-World team)](https://imlixinyang.github.io/FlashWorld-Project-Page). Last verified 2026-12-19.
 
 **Inputs**
 
@@ -942,7 +942,7 @@ Vendor: [Meta](https://arxiv.org/abs/2511.16825). Announced 2025-11-20. Last ver
 
 <a id="hunyuan3d-worldclaw"></a>
 
-Vendor: [Tencent Hunyuan](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw). Announced 2026-08-07. Last verified 2026-10-20.
+Vendor: [Tencent Hunyuan](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw). Announced 2026-08-07. Last verified 2026-12-19.
 
 **Access:** Paper and project page only. The repository README news line reads "2026.08.07: Paper and project page are released!" and the repository holds a README and images, with no code, weights or licence file at the time of reading.
 

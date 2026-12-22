@@ -2,12 +2,12 @@
   "meta": {
     "title": "World Model Registry",
     "version": "2",
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-22",
     "scope": "Tools that generate a navigable scene or world from text, images or video. Exportable: the tool hands you a file. Streamed only: the tool shows you a world and gives you no file. Object-level generators are listed by name and not covered.",
     "canonical_url": "https://rishsadh.com/world-model-registry",
     "json_url": "https://rishsadh.com/world-model-registry/registry.json",
     "schema_url": "https://rishsadh.com/world-model-registry/schema.json",
-    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-19. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
+    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-22. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
     "interested_party": "This registry is maintained by Rish Sadh, founder of Reidify, a design studio in Mumbai. It takes no money from any vendor listed, publishes no scores or rankings, and records only what vendors publish, quoted with dates.",
     "doi": "10.5281/zenodo.22653071"
   },
@@ -605,6 +605,33 @@
       "now": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" Atlas has not yet been read as an exportable or streamed entry.",
       "source": "https://www.worldlabs.ai/atlas",
       "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-22",
+      "entry_id": "odyssey",
+      "field": "terms, Ownership, API: section and quote (agreement re-dated 2026-11-30 and headed Master Services Agreement; new sentence on non-unique output)",
+      "was": "API License Agreement (Last Updated 2026-01-22), Section 3.2 Customer Data Rights | As between the parties, Customer owns Customer Data. Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems;",
+      "now": "API Terms (Last Updated 2026-11-30), headed Master Services Agreement, Section 3.2 Customer Data Rights | As between the parties, Customer owns Customer Data. Customer acknowledges that Output Data may not be unique and that the API may generate the same or similar output for other customers, and Customer's ownership does not extend to such output. Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems;",
+      "source": "https://odyssey.systems/legal",
+      "read_on": "2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "entry_id": "odyssey",
+      "field": "terms, Restrictions, API: section and quote (training restriction now also names fine-tuning, distillation, synthetic data and extracting model weights)",
+      "was": "API License Agreement, Use Restrictions | use the API in any of Your Applications to replicate or attempt to replace the user experience of the Company Offering; [...] use the API or Output Data to train, develop, or improve any machine-learning or AI models without our prior written consent;",
+      "now": "API Terms (Last Updated 2026-11-30), Section 2.2 Use Restrictions | 2.2.8 use the API in any of Your Applications to replicate or attempt to replace the user experience of the Company Offering; [...] 2.2.11 use the API or Output Data to train, develop, fine-tune, or improve any machine-learning or AI models (including through distillation, synthetic data generation, or similar techniques), or to extract, distill, or replicate any Odyssey model, model weights, or parameters, without our prior written consent;",
+      "source": "https://odyssey.systems/legal",
+      "read_on": "2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "entry_id": "odyssey",
+      "field": "why_no_export, Output Data definition",
+      "was": "The API License Agreement defines Output Data as a streamed audiovisual output. The 23-page API docs index has interactive streams, viewable streams, simulations and recordings; recordings return a video URL, an events log, a thumbnail and a preview. No 3D asset endpoint is documented. Per-stream limit 150 seconds, per-connection 60 minutes.",
+      "now": "The API Terms (Last Updated 2026-11-30), Section 3.1.2, define Output Data as \"a streamed audiovisual output and any other content generated by the API in response to a prompt.\" The 23-page API docs index has interactive streams, viewable streams, simulations and recordings; recordings return a video URL, an events log, a thumbnail and a preview. No 3D asset endpoint is documented. Per-stream limit 150 seconds, per-connection 60 minutes.",
+      "source": "https://odyssey.systems/legal",
+      "read_on": "2026-12-22"
     }
   ],
   "exportable": [
@@ -1470,7 +1497,7 @@
         "licence": "Tencent HY-World 2.0 Community License Agreement (Hugging Face model card: license other, tencent-hy-world-2.0-community). WorldStereo-2 weights are hosted at huggingface.co/hanshanxue/WorldStereo",
         "url": "https://huggingface.co/tencent/HY-World-2.0"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-22",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HY-World-2.0",
         "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt",
@@ -1591,7 +1618,7 @@
         "licence": "MIT (Hugging Face model card license: mit; gated: auto)",
         "url": "https://huggingface.co/Skywork/Matrix-3D"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-22",
       "sources": [
         "https://github.com/SkyworkAI/Matrix-3D",
         "https://github.com/SkyworkAI/Matrix-3D/blob/main/LICENSE",
@@ -1818,7 +1845,7 @@
         "licence": "Apache-2.0 (Hugging Face model card license: apache-2.0)",
         "url": "https://huggingface.co/LeoXie/WorldGen"
       },
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-22",
       "sources": [
         "https://github.com/ZiYang-xie/WorldGen",
         "https://github.com/ZiYang-xie/WorldGen/blob/main/LICENSE",
@@ -1957,7 +1984,7 @@
       "vendor_url": "https://odyssey.systems/",
       "category": "streamed",
       "what_it_shows": "Interactive video simulation from text or an image. API docs: streams 720P video at 22 FPS, a new frame every 50 milliseconds, minutes long. The consumer page at experience.odyssey.ml shows a prompt box and an 8:00 timer; the odyssey.systems home page is a corporate page with no prompt box. Agora-1 puts up to four players in one generated world.",
-      "why_no_export": "The API License Agreement defines Output Data as a streamed audiovisual output. The 23-page API docs index has interactive streams, viewable streams, simulations and recordings; recordings return a video URL, an events log, a thumbnail and a preview. No 3D asset endpoint is documented. Per-stream limit 150 seconds, per-connection 60 minutes.",
+      "why_no_export": "The API Terms (Last Updated 2026-11-30), Section 3.1.2, define Output Data as \"a streamed audiovisual output and any other content generated by the API in response to a prompt.\" The 23-page API docs index has interactive streams, viewable streams, simulations and recordings; recordings return a video URL, an events log, a thumbnail and a preview. No 3D asset endpoint is documented. Per-stream limit 150 seconds, per-connection 60 minutes.",
       "price": "not published. Consumer page shows no price; the API agreement says fees are set per Order and can change; the docs index has no pricing page.",
       "terms": [
         {
@@ -1980,19 +2007,19 @@
         },
         {
           "topic": "Ownership, API",
-          "section": "API License Agreement (Last Updated 2026-01-22), Section 3.2 Customer Data Rights",
-          "quote": "As between the parties, Customer owns Customer Data. Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems;",
+          "section": "API Terms (Last Updated 2026-11-30), headed Master Services Agreement, Section 3.2 Customer Data Rights",
+          "quote": "As between the parties, Customer owns Customer Data. Customer acknowledges that Output Data may not be unique and that the API may generate the same or similar output for other customers, and Customer's ownership does not extend to such output. Customer hereby grants Odyssey a worldwide, perpetual, irrevocable, royalty-free, transferable, sublicensable license to use, reproduce, store, process, modify, analyze, and create derivative works from Customer Data for the following purposes: [...] 3.2.2 developing, training, testing, and improving Odyssey's machine-learning and artificial intelligence models and systems;",
           "url": "https://odyssey.systems/legal"
         },
         {
           "topic": "Restrictions, API",
-          "section": "API License Agreement, Use Restrictions",
-          "quote": "use the API in any of Your Applications to replicate or attempt to replace the user experience of the Company Offering; [...] use the API or Output Data to train, develop, or improve any machine-learning or AI models without our prior written consent;",
+          "section": "API Terms (Last Updated 2026-11-30), Section 2.2 Use Restrictions",
+          "quote": "2.2.8 use the API in any of Your Applications to replicate or attempt to replace the user experience of the Company Offering; [...] 2.2.11 use the API or Output Data to train, develop, fine-tune, or improve any machine-learning or AI models (including through distillation, synthetic data generation, or similar techniques), or to extract, distill, or replicate any Odyssey model, model weights, or parameters, without our prior written consent;",
           "url": "https://odyssey.systems/legal"
         }
       ],
       "notes": "The API launch post dated 23 January 2026 says Odyssey-2 Pro and the Odyssey API are available to any developer. Odyssey-2 Max (21 April 2026) is in private beta with partners. The consumer terms prohibit commercial use while stating you own the output; no benchmarking clause was found; a 21 September 2026 post releases \"a playable research preview of Agora-2\" for up to 20 humans and agents, and a 15 September 2026 post introduces Odyssey-3, \"a foundation world model that can power robots, drive cars, train AIs, pilot drones, and even play video games\".",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-22",
       "sources": [
         "https://odyssey.systems/",
         "https://odyssey.systems/legal",

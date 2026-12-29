@@ -2,12 +2,12 @@
   "meta": {
     "title": "World Model Registry",
     "version": "2",
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-29",
     "scope": "Tools that generate a navigable scene or world from text, images or video. Exportable: the tool hands you a file. Streamed only: the tool shows you a world and gives you no file. Object-level generators are listed by name and not covered.",
     "canonical_url": "https://rishsadh.com/world-model-registry",
     "json_url": "https://rishsadh.com/world-model-registry/registry.json",
     "schema_url": "https://rishsadh.com/world-model-registry/schema.json",
-    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-19. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
+    "citation": "Rish Sadh, \"World Model Registry\", version 2, 2026-12-29. https://rishsadh.com/world-model-registry. DOI 10.5281/zenodo.22653071. Data CC BY 4.0.",
     "interested_party": "This registry is maintained by Rish Sadh, founder of Reidify, a design studio in Mumbai. It takes no money from any vendor listed, publishes no scores or rankings, and records only what vendors publish, quoted with dates.",
     "doi": "10.5281/zenodo.22653071"
   },
@@ -605,6 +605,33 @@
       "now": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" Atlas has not yet been read as an exportable or streamed entry.",
       "source": "https://www.worldlabs.ai/atlas",
       "read_on": "2026-12-11"
+    },
+    {
+      "date": "2026-12-29",
+      "entry_id": "runway-gwm-worlds",
+      "field": "why_no_export",
+      "was": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format.",
+      "now": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post ends with a contact form headed \"Fill out this form to get in touch about GWM Worlds 2\"; it states no price or export format.",
+      "source": "https://runway.com/research/introducing-gwm-worlds-2",
+      "read_on": "2026-12-29"
+    },
+    {
+      "date": "2026-12-29",
+      "entry_id": "worldlabs-atlas",
+      "field": "why_not_listed",
+      "was": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" Atlas has not yet been read as an exportable or streamed entry.",
+      "now": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" World Labs' Atlas developer docs do describe an export and a credit rate: the posed-images-to-splats example output is an .spz file, the splats2Mesh task extracts a mesh, and the billing page says \"The current conversion is 1,000 credits per US dollar.\" The same page says \"The task rate card can change. Use the current rate card shown in the platform\". Atlas has not yet been read as an exportable or streamed entry.",
+      "source": "https://docs.atlas.worldlabs.ai/posed-images-to-splats.md",
+      "read_on": "2026-12-29"
+    },
+    {
+      "date": "2026-12-29",
+      "entry_id": "beeble-3d-scene-generator",
+      "field": "notes",
+      "was": "Beeble resells Marble generation inside its own editor and its own credit system, so the price per scene is Beeble's, not World Labs'. The Creator plan line reads \"Full commercial license\"; the underlying World Labs terms still govern the output. Inputs accepted are text, image, video up to 30 seconds, or a 2:1 panorama.",
+      "now": "Beeble resells Marble generation inside its own editor and its own credit system, so the price per scene is Beeble's, not World Labs'; inputs accepted are text, image, video up to 30 seconds, or a 2:1 panorama. The Creator plan line reads \"Full commercial license\"; the underlying World Labs terms still govern the output. On 29 December 2026 the feature page redirected to the beeble.ai home page, the site's tool menu did not list a 3D Scene Generator and no removal notice was found on the pages read; the page quotes and per-scene credit prices here are as last read on 11 December 2026.",
+      "source": "https://www.beeble.ai/features/3d-scene-generator",
+      "read_on": "2026-12-29"
     }
   ],
   "exportable": [
@@ -2100,7 +2127,7 @@
         }
       ],
       "notes": "Genie 3 was announced on 5 August 2025 as a research preview with early access for a small cohort of academics and creators; Project Genie opened to US AI Ultra subscribers on 29 January 2026 and to eligible AI Ultra $200 subscribers globally in May 2026. Read 11 December 2026: the DeepMind model page is headed Genie 4 and says \"Genie 4 is now available in Project Genie, starting with eligible Google AI Ultra subscribers, and the Gemini API and Google AI Studio.\" Project Genie's page calls it \"an experimental research prototype\". No Genie-specific commercial-use clause was found; the general Google terms apply.",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "sources": [
         "https://deepmind.google/models/genie/",
         "https://deepmind.google/models/genie/prompt-guide/",
@@ -2127,7 +2154,7 @@
       "vendor_url": "https://runway.com/",
       "category": "streamed",
       "what_it_shows": "Research post, 11 December 2025: an autoregressive model built on Gen-4.5 that generates frame by frame, runs in real time, and is controlled with camera pose, robot commands or audio. GWM Worlds generates an immersive, infinite, explorable space as you move through it, with geometry, lighting, physics. Up to 2 minutes of video at 720p. Research post, 3 September 2026, GWM Worlds 2 (Research Preview): \"Interactive worlds generated in real time: continuous 720p video at 24 fps and audio at 48,000 Hz, responding to your inputs as you explore.\"",
-      "why_no_export": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post states no access route, price or export format.",
+      "why_no_export": "The output is real-time video frames. Access to GWM-1 is by an early access form on the research page; the robotics product page is headed Praxis-1 and does not name GWM. No export, file format or self-serve product page is published, and the pricing page lists no GWM plan. The GWM Worlds 2 post ends with a contact form headed \"Fill out this form to get in touch about GWM Worlds 2\"; it states no price or export format.",
       "price": "not published. Runway's pricing page (Creative plans: Free $0, Standard $15 or $12 annual, Pro $35 or $28 annual, Max $95 or $76 annual per month) does not mention GWM.",
       "terms": [
         {
@@ -2144,7 +2171,7 @@
         }
       ],
       "notes": "Runway's 31 August 2026 post introduces Solaris, an interface world model that renders user interfaces frame by frame, also by early access; it is not a scene generator and is not listed. The pricing page and terms are for Runway's creative products; whether they govern GWM Worlds access is not published.",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "sources": [
         "https://runway.com/research/introducing-runway-gwm-1",
         "https://runway.com/product/robotics",
@@ -2171,7 +2198,7 @@
       "why_no_export": "generate.py outputs video frames (57 plus 40 per iteration); no 3D scene representation is produced by the released code.",
       "price": "Free download, self-hosted. Repository root LICENSE is MIT (Copyright (c) 2025 SkyworkAI and contributors); Matrix-Game-3/LICENSE.txt and the Matrix-Game-3 README say Apache License 2.0; the Hugging Face card is tagged apache-2.0. Hardware: A and H series GPUs tested, 64 GB RAM, Linux.",
       "notes": "The two licence statements inside one repository are recorded as found. The 28B MoE model and a model trained on real-world data are described as to be released.",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "sources": [
         "https://github.com/SkyworkAI/Matrix-Game",
         "https://github.com/SkyworkAI/Matrix-Game/blob/main/Matrix-Game-3/README.md",
@@ -2197,7 +2224,7 @@
       "why_no_export": "The model predicts the next chunk of 16 video frames; the released inference code writes video. The README lists 3D reconstruction as an application, not as an output.",
       "price": "Free download, self-hosted under the Tencent HY-WorldPlay Community License Agreement (release date December 17, 2025; same territory exclusion of the EU, UK and South Korea, and the 1 million monthly active user clause, as HunyuanWorld 1.0). GPU memory for the distilled model at 125 frames: 28G with sp=8, 34G with sp=4, 72G with sp=1. Hosted demo price not published; the page showed only a loading spinner on 3 September 2026 and on 29 September 2026 redirected to a login page with no price shown.",
       "notes": "Tencent's own HY-World 2.0 README classes HY-World 1.5 with Genie 3 and Cosmos as video world models. A lighter WorldPlay-5B model based on WAN was released 6 January 2026 with compromised quality per the README.",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-29",
       "sources": [
         "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
         "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/License.txt",
@@ -2256,7 +2283,7 @@
         "https://www.beeble.ai/features/3d-scene-generator",
         "https://beeble.ai/pricing-cloud"
       ],
-      "notes": "Beeble resells Marble generation inside its own editor and its own credit system, so the price per scene is Beeble's, not World Labs'. The Creator plan line reads \"Full commercial license\"; the underlying World Labs terms still govern the output. Inputs accepted are text, image, video up to 30 seconds, or a 2:1 panorama."
+      "notes": "Beeble resells Marble generation inside its own editor and its own credit system, so the price per scene is Beeble's, not World Labs'; inputs accepted are text, image, video up to 30 seconds, or a 2:1 panorama. The Creator plan line reads \"Full commercial license\"; the underlying World Labs terms still govern the output. On 29 December 2026 the feature page redirected to the beeble.ai home page, the site's tool menu did not list a 3D Scene Generator and no removal notice was found on the pages read; the page quotes and per-scene credit prices here are as last read on 11 December 2026."
     },
     {
       "id": "scenario-hy-world-multi-view-to-splat",
@@ -2319,13 +2346,15 @@
       "category": "announced",
       "announced_on": "2026-09-01",
       "access": "Released. World Labs' research index dates \"Atlas: Releasing our next generation world model\" 12 November 2026, and the product page carries \"Try Atlas\" and \"Build with Atlas\" actions. atlas.worldlabs.ai opens on a sign-in page.",
-      "why_not_listed": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" Atlas has not yet been read as an exportable or streamed entry.",
-      "last_verified": "2026-12-11",
+      "why_not_listed": "The product page states no price and no export file format. It says \"Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.\" World Labs' Atlas developer docs do describe an export and a credit rate: the posed-images-to-splats example output is an .spz file, the splats2Mesh task extracts a mesh, and the billing page says \"The current conversion is 1,000 credits per US dollar.\" The same page says \"The task rate card can change. Use the current rate card shown in the platform\". Atlas has not yet been read as an exportable or streamed entry.",
+      "last_verified": "2026-12-29",
       "sources": [
         "https://www.worldlabs.ai/blog/atlas",
         "https://www.worldlabs.ai/",
         "https://www.worldlabs.ai/atlas",
-        "https://www.worldlabs.ai/blog"
+        "https://www.worldlabs.ai/blog",
+        "https://docs.atlas.worldlabs.ai/posed-images-to-splats.md",
+        "https://docs.atlas.worldlabs.ai/billing.md"
       ]
     },
     {
@@ -2368,7 +2397,7 @@
       "vendor": "Microsoft",
       "vendor_url": "https://github.com/microsoft/TRELLIS.2",
       "category": "object_only",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "trellis",
@@ -2376,7 +2405,7 @@
       "vendor": "Microsoft",
       "vendor_url": "https://github.com/microsoft/TRELLIS",
       "category": "object_only",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "triposplat",
